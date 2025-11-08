@@ -1,0 +1,44 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}
+Liste des Articles
+{% endblock %}
+
+{% block body %}
+<section class="articles">
+
+<article>
+  <h2>Titre de l'article</h2>
+  <div class="metadata">Écrit le 08/09/2024 à 21:43 - Catégorie : Symfony</div>
+  <div class="content">
+    <img src="https://www.startpage.com/av/proxy-image?piurl=https%3A%2F%2Ffatstacksblog.com%2Fwp-content%2Fuploads%2F2019%2F11%2FPerson-writing-article-nov26.jpg&sp=1740386570T5ec6e66c23dc317cfa9d5e35c33d2d3643fd0d8ea23757ffe74fd20f4ef2ea7a" alt="Image de l'article">
+    <p>C'est mon premier projet Symfony à l'ISET Kélibia section MDW. Je suis en train de découvrir ce framework.</p>
+    <p>Je suis très convaincue d'être parmi les étudiants de l'ISET. Ça me fait plaisir d'appartenir à la section MDW.</p>
+    <a href="{{path('app_show')}}" class="btn btn-primary">Lire la suite</a>
+  </div>
+</article>
+
+<article>
+  <h2>Titre de l'article</h2>
+  <div class="metadata">Écrit le 08/09/2024 à 21:43 - Catégorie : Symfony</div>
+  <div class="content">
+    <img src="https://www.startpage.com/av/proxy-image?piurl=https%3A%2F%2Ffatstacksblog.com%2Fwp-content%2Fuploads%2F2019%2F11%2FPerson-writing-article-nov26.jpg&sp=1740386570T5ec6e66c23dc317cfa9d5e35c33d2d3643fd0d8ea23757ffe74fd20f4ef2ea7a" alt="Image de l'article">
+    <p>C'est mon premier projet Symfony à l'ISET Kélibia MDW3. Je suis en train de découvrir ce framework.</p>
+    <p>Je suis très heureuse d'être parmi les étudiants de l'ISET. Ça me fait plaisir d'appartenir à la section MDW.</p>
+    <a href="{{path('app_show')}}" class="btn btn-primary">Lire la suite</a>
+  </div>
+</article>
+
+<article>
+  <h2>Titre de l'article</h2>
+  <div class="metadata">Écrit le 08/09/2024 à 21:43 - Catégorie : Symfony</div>
+  <div class="content">
+    <img src="https://www.startpage.com/av/proxy-image?piurl=https%3A%2F%2Ffatstacksblog.com%2Fwp-content%2Fuploads%2F2019%2F11%2FPerson-writing-article-nov26.jpg&sp=1740386570T5ec6e66c23dc317cfa9d5e35c33d2d3643fd0d8ea23757ffe74fd20f4ef2ea7a" with="350"  alt="Image de l'article">
+    <p>C'est mon premier projet Symfony à l'ISET Kélibia MDW3. Je suis en train de découvrir ce framework.</p>
+    <p>Je suis très heureuse d'être parmi les étudiants de l'ISET. Ça me fait plaisir d'appartenir à la section MDW.</p>
+    <a href="{{path('app_show')}}" class="btn btn-primary">Lire la suite</a>
+  </div>
+</article>
+
+</section>
+{% endblock %}
